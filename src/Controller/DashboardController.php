@@ -20,16 +20,6 @@ final class DashboardController extends AbstractController
         CategoryRepository $categoryRepository
     ): Response {
 
-        // ✅ Check if user is logged in
-        if (!$this->getUser()) {
-            // Show custom Access Denied page
-            return new Response(
-                'Access Denied: you must be logged in to access this area.',
-                Response::HTTP_FORBIDDEN
-            );
-        }
-        //  return new Response('Welcome to the dashboard! (Protected Area)');
-
         // ✅ Dashboard data counts
         $partsCount = $partRepository->count([]);
         $categoriesCount = $categoryRepository->count([]);
