@@ -28,8 +28,8 @@ final class DashboardController extends AbstractController
                 Response::HTTP_FORBIDDEN
             );
         }
-         return new Response('Welcome to the dashboard! (Protected Area)');
-         
+        //  return new Response('Welcome to the dashboard! (Protected Area)');
+
         // ✅ Dashboard data counts
         $partsCount = $partRepository->count([]);
         $categoriesCount = $categoryRepository->count([]);
